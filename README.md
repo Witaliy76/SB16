@@ -9,6 +9,4 @@ Autonomous ESP32-S3 DSP module firmware with I2S audio processing and a web flas
 
 ## Documentation
 
-- [SB16 Universal DSP Control Protocol v1.0 — draft](docs/PROTOCOL.md)
-
-The protocol document is a design draft. Firmware implementation and hardware validation are tracked separately.
+Protocol DFE v1.0 is maintained in [Witaliy76/DFE_proto](https://github.com/Witaliy76/DFE_proto/blob/main/docs/PROTOCOL.md). Firmware implementation and hardware validation are tracked separately.
