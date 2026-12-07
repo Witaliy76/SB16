@@ -6,8 +6,6 @@ Autonomous ESP32-S3 DSP module firmware with I2S audio processing and a web flas
 
 - DSP audio processing module.
 - Protocol-based control and monitoring.
-- SB16-only cumulative powered-on runtime limit: 1440 hours (60 days), persisted through the existing NVS mechanism.
-- The runtime restriction is enforced by the module firmware, never by the universal remote.
 
 ## Documentation
 
