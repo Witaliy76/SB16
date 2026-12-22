@@ -1,6 +1,6 @@
 # Прошивка SB16 на ESP32-S3 N16R8
 
-**[Прошить SB16 из браузера](https://witaliy76.github.io/SB16/)** · [Подключение GPIO REV 7](https://witaliy76.github.io/SB16/#gpio)
+**[Прошить SB16 из браузера](https://witaliy76.github.io/SB16/?lang=ru)** · [Подключение GPIO REV 7](https://witaliy76.github.io/SB16/?lang=ru#gpio)
 
 Для первой установки на ESP32-S3 N16R8 открой страницу в Chrome или Edge на компьютере. **Полная запись стирает настройки и пресеты.**
 

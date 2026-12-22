@@ -1,34 +1,79 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SB16 · Установка прошивки</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#123e32,transparent 65%),#080e10;color:#e8f4ef;font:17px/1.5 system-ui}main{max-width:740px;margin:6vh auto;padding:20px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-weight:750;letter-spacing:2px;color:#75ef96}small{color:#75dce1;letter-spacing:1px}section{margin:26px 0;padding:clamp(18px,5vw,40px);background:#121c1ded;border:1px solid #33514b;border-radius:20px;box-shadow:0 20px 60px #0005}h1{font-size:clamp(27px,5vw,42px);line-height:1.1;margin:0 0 12px}ol{padding-left:22px;margin:26px 0}li{margin:10px 0}li::marker,a{color:#74dfd9}label{display:flex;align-items:start;gap:12px;background:#30281b;color:#ffda90;padding:16px;border-radius:10px}input{accent-color:#6deb95;min-width:20px;height:20px}button{width:100%;margin-top:20px;padding:16px;background:#7af79b;color:#062916;font:bold 18px system-ui;border:0;border-radius:10px;cursor:pointer}button:disabled{opacity:.42;cursor:default}p,footer{font-size:15px;color:#bdcecb}a{text-underline-offset:4px}table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 0;border-bottom:1px solid #33514b}th{color:#7af79b;width:6em}h2{margin:0}summary{cursor:pointer}img{width:100%;margin-top:16px;border-radius:10px}</style>
-<main><header>SB16 / STUDIO GREEN <small>DSP · 2238bb77</small></header>
-<section><h1>Первая установка</h1><small>ESP32-S3 · N16R8 · 16 МБ Flash</small>
-<p><a href="#gpio">Подключение GPIO ↓</a> · Chrome или Edge на ПК</p><p>Для новой платы или полной переустановки. Чтобы сохранить настройки, открой <a href="https://github.com/Witaliy76/SB16/blob/main/docs/FLASHING.md">инструкцию по обновлению</a>.</p>
-<ol><li>Убавь громкость и закрой пульт и монитор порта.</li><li>Отключи внешние 5 В. Подключи плату DSP кабелем USB с передачей данных. Платы с Secure Boot или шифрованием Flash не подходят.</li><li>Выбери порт DSP, затем Install. Дождись завершения записи, не отключая USB.</li></ol>
-<label><input id="ok" type="checkbox" autocomplete="off">Это моя плата DSP N16R8. Я понимаю, что запись удалит настройки и пресеты.</label>
-<esp-web-install-button manifest="manifest.json"><button id="go" slot="activate" disabled>Выбрать USB-порт</button></esp-web-install-button>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#123e32,transparent 65%),#080e10;color:#e8f4ef;font:17px/1.5 system-ui}main{max-width:740px;margin:6vh auto;padding:20px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{font-weight:750;letter-spacing:2px;color:#75ef96}small{color:#75dce1;letter-spacing:1px}section{margin:26px 0;padding:clamp(18px,5vw,40px);background:#121c1ded;border:1px solid #33514b;border-radius:20px;box-shadow:0 20px 60px #0005}h1{font-size:clamp(27px,5vw,42px);line-height:1.1;margin:0 0 12px}ol{padding-left:22px;margin:26px 0}li{margin:10px 0}li::marker,a{color:#74dfd9}label{display:flex;align-items:start;gap:12px;background:#30281b;color:#ffda90;padding:16px;border-radius:10px}input{accent-color:#6deb95;min-width:20px;height:20px}button{width:100%;margin-top:20px;padding:16px;background:#7af79b;color:#062916;font:bold 18px system-ui;border:0;border-radius:10px;cursor:pointer}button:disabled{opacity:.42;cursor:default}p,footer{font-size:15px;color:#bdcecb}a{text-underline-offset:4px}table{width:100%;border-collapse:collapse;font-size:16px}th,td{text-align:left;vertical-align:top;padding:10px 0;border-bottom:1px solid #33514b}th{color:#7af79b;width:6em}h2{margin:0}summary{cursor:pointer}img{width:100%;margin-top:16px;border-radius:10px}nav{display:flex;gap:4px}nav button{margin:0;padding:9px 14px;font-size:15px;background:#203335;color:#cff5ec}nav [aria-pressed=true]{background:#7af79b;color:#062916}esp-web-install-button[hidden]{display:none}</style>
+<main><header>SB16 / STUDIO GREEN <small>DSP · 2238bb77</small><nav aria-label="Язык / Language"><button lang="ru" type="button">RU</button><button lang="en" type="button">EN</button></nav></header>
+<section><h1><span data-en="First installation">Первая установка</span></h1><small><span data-en="ESP32-S3 · N16R8 · 16 MB flash">ESP32-S3 · N16R8 · 16 МБ Flash</span></small>
+<p><a href="#gpio"><span data-en="GPIO wiring ↓">Подключение GPIO ↓</span></a><span data-en=" · Desktop Chrome or Edge"> · Chrome или Edge на ПК</span></p><p><span data-en="Use this for a new board or a full reinstall. To preserve your settings, see the ">Для новой платы или полной переустановки. Чтобы сохранить настройки, открой </span><a href="https://github.com/Witaliy76/SB16/blob/main/docs/FLASHING.md"><span data-en="update guide (Russian)">инструкцию по обновлению</span></a>.</p>
+<ol><li><span data-en="Turn down the amplifier and close SB16remote and any serial monitor.">Убавь громкость и закрой пульт и монитор порта.</span></li><li><span data-en="Disconnect external 5 V power. Connect the DSP board with a USB data cable. This installer does not support Secure Boot or flash encryption.">Отключи внешние 5 В. Подключи плату DSP кабелем USB с передачей данных. Платы с Secure Boot или шифрованием Flash не подходят.</span></li><li><span data-en="Select the DSP port, then choose Install. Keep USB connected until installation finishes.">Выбери порт DSP, затем Install. Дождись завершения записи, не отключая USB.</span></li></ol>
+<label><input id="ok" type="checkbox" autocomplete="off"><span data-en="I confirm this is my N16R8 DSP board and understand that installation will erase settings and presets.">Это моя плата DSP N16R8. Я понимаю, что запись удалит настройки и пресеты.</span></label>
+<esp-web-install-button manifest="manifest.json"><button id="go" slot="activate" disabled><span data-en="Select USB port">Выбрать USB-порт</span></button></esp-web-install-button>
 <p id="info" role="status">Загрузка ESP Web Tools…</p>
-<details><summary>Плата не отвечает?</summary><p>Удерживай BOOT, нажми и отпусти RESET, затем отпусти BOOT. Выбери порт повторно.</p></details></section>
-<section id="gpio"><small>REV 7 · I²S · 3,3 В</small><h2>Подключение SB16</h2>
-<p>Обесточь платы. Соедини GND источника, SB16 и ЦАП PCM5102A. Источник задаёт тактирование.</p>
+<details><summary><span data-en="Board not responding?">Плата не отвечает?</span></summary><p><span data-en="Hold BOOT, press and release RESET, then release BOOT. Select the port again.">Удерживай BOOT, нажми и отпусти RESET, затем отпусти BOOT. Выбери порт повторно.</span></p></details></section>
+<section id="gpio"><small><span data-en="REV 7 · I²S · 3.3 V">REV 7 · I²S · 3,3 В</span></small><h2><span data-en="SB16 wiring">Подключение SB16</span></h2>
+<p><span data-en="Power off all boards. Connect the grounds of the source, SB16 and PCM5102A DAC together. The source supplies both clocks.">Обесточь платы. Соедини GND источника, SB16 и ЦАП PCM5102A. Источник задаёт тактирование.</span></p>
 <table aria-label="Выводы ESP32-S3">
-<tr><th>GPIO4</th><td>BCK источника → BCLK IN</td></tr>
-<tr><th>GPIO5</th><td>LRCK источника → LRCK IN</td></tr>
-<tr><th>GPIO6</th><td>DOUT источника → DIN модуля</td></tr>
-<tr><th>GPIO7</th><td>DOUT модуля → DIN ЦАП</td></tr>
-<tr><th>GPIO15</th><td>MUTE → 680 Ом–1 кОм → XSMT. От XSMT поставь 10 кОм на GND. Сначала разомкни прямую связь XSMT с 3,3 В, если она есть.</td></tr></table>
-<p>BCK и LRCK идут с источника прямо на BCK и LCK ЦАП. На ответвлениях к GPIO4 и GPIO5 и в линиях данных GPIO6 и GPIO7 поставь по 33–100 Ом. На ЦАП SCK соединяется с GND, FMT — LOW. Не соединяй DOUT источника с DIN ЦАП.</p>
+<tr><th>GPIO4</th><td><span data-en="Source BCK → BCLK IN">BCK источника → BCLK IN</span></td></tr>
+<tr><th>GPIO5</th><td><span data-en="Source LRCK → LRCK IN">LRCK источника → LRCK IN</span></td></tr>
+<tr><th>GPIO6</th><td><span data-en="Source DOUT → module DIN">DOUT источника → DIN модуля</span></td></tr>
+<tr><th>GPIO7</th><td><span data-en="Module DOUT → DAC DIN">DOUT модуля → DIN ЦАП</span></td></tr>
+<tr><th>GPIO15</th><td><span data-en="MUTE → 680 Ω–1 kΩ → XSMT. Add a 10 kΩ pull-down from XSMT to GND. Disconnect any direct link from XSMT to 3.3 V first.">MUTE → 680 Ом–1 кОм → XSMT. От XSMT поставь 10 кОм на GND. Сначала разомкни прямую связь XSMT с 3,3 В, если она есть.</span></td></tr></table>
+<p><span data-en="Connect source BCK and LRCK directly to DAC BCK and LCK. Fit 33–100 Ω resistors on the branches to GPIO4 and GPIO5 and on each data line (GPIO6 and GPIO7). Tie DAC SCK to GND and set FMT to LOW. Never connect source DOUT directly to DAC DIN.">BCK и LRCK идут с источника прямо на BCK и LCK ЦАП. На ответвлениях к GPIO4 и GPIO5 и в линиях данных GPIO6 и GPIO7 поставь по 33–100 Ом. На ЦАП SCK соединяется с GND, FMT — LOW. Не соединяй DOUT источника с DIN ЦАП.</span></p>
 <a href="SB16-I2S-Source-REV7.png"><img loading="lazy" src="SB16-I2S-Source-REV7.png" alt="Открыть полную схему подключения REV 7"></a></section>
-<p>Только для личного некоммерческого использования. Перепродажа запрещена. <a href="https://github.com/Witaliy76/SB16/blob/main/LICENSE">Лицензия прошивки</a></p><footer><a href="SB16-I2S-Source-REV7.png">Схема подключения</a><a href="https://github.com/Witaliy76/SB16/releases/latest">Прошивка ZIP</a><a href="https://github.com/Witaliy76/SB16remote/releases/latest">Скачать пульт ↗</a></footer></main>
+<p><span data-en="Personal, non-commercial use only. Resale prohibited. ">Только для личного некоммерческого использования. Перепродажа запрещена. </span><a href="https://github.com/Witaliy76/SB16/blob/main/LICENSE"><span data-en="Firmware license">Лицензия прошивки</span></a></p><footer><a href="SB16-I2S-Source-REV7.png"><span data-en="Wiring diagram (Russian)">Схема подключения</span></a><a href="https://github.com/Witaliy76/SB16/releases/latest"><span data-en="Firmware ZIP">Прошивка ZIP</span></a><a href="https://github.com/Witaliy76/SB16remote/releases/latest"><span data-en="Download controller ↗">Скачать пульт ↗</span></a></footer></main>
 <script type="module">
-const ok=document.querySelector('#ok'),go=document.querySelector('#go'),info=document.querySelector('#info');
-ok.checked=false;
-if(location.protocol==='file:'||!isSecureContext||!navigator.serial) info.textContent='Для прошивки открой страницу через HTTPS или localhost в Chrome или Edge на компьютере.';
-else try{
-await import('https://unpkg.com/esp-web-tools@10.4.0/dist/web/install-button.js?module');
-await customElements.whenDefined('esp-web-install-button');
-info.textContent='Запись начнётся после подтверждения в окне установщика.';
-ok.onchange=()=>go.disabled=!ok.checked;
-go.disabled=!ok.checked;
-}catch{info.textContent='Установщик недоступен. Проверь интернет или скачай ZIP.'}
+const $ = selector => document.querySelector(selector);
+const ok = $('#ok'), go = $('#go'), installer = $('esp-web-install-button');
+const labels = [...document.querySelectorAll('[data-en]')];
+const buttons = [...document.querySelectorAll('nav button')];
+const key = 'sb16.language';
+const status = {
+  loading: ['Загрузка ESP Web Tools…','Loading ESP Web Tools…'],
+  ready: ['Подтверди запись в окне установщика кнопкой Install.','Confirm installation in the installer dialog by choosing Install.'],
+  unsupported: ['Открой сайт по HTTPS в Chrome или Edge на компьютере.','Open this site over HTTPS in desktop Chrome or Edge.'],
+  error: ['Установщик недоступен. Проверь интернет или скачай ZIP.','Installer unavailable. Check your connection or download the ZIP.']
+};
+let state = 'loading', saved;
+try { saved = localStorage.getItem(key); } catch {}
+const url = new URL(location.href);
+const supported = lang => ['ru','en'].includes(lang);
+let lang = [url.searchParams.get('lang'), saved].find(supported)
+  || (navigator.language.toLowerCase().startsWith('ru') ? 'ru' : 'en');
+
+ok.checked = false;
+labels.forEach(el => el.dataset.ru = el.textContent);
+function update() {
+  $('#info').textContent = status[state][lang === 'en' ? 1 : 0];
+  go.disabled = !ok.checked || state !== 'ready';
+  installer.hidden = ['unsupported','error'].includes(state);
+}
+function render() {
+  const en = lang === 'en';
+  document.documentElement.lang = lang;
+  document.title = en ? 'SB16 · Firmware installer' : 'SB16 · Установка прошивки';
+  labels.forEach(el => el.textContent = el.dataset[lang]);
+  buttons.forEach(el => el.setAttribute('aria-pressed', String(el.lang === lang)));
+  $('table').setAttribute('aria-label', en ? 'ESP32-S3 pins' : 'Выводы ESP32-S3');
+  $('img').alt = en ? 'Open REV 7 wiring diagram (Russian)' : 'Открыть полную схему подключения REV 7';
+  update();
+}
+buttons.forEach(el => el.onclick = () => {
+  lang = el.lang;
+  try { localStorage.setItem(key, lang); } catch {}
+  url.hash = location.hash;
+  url.searchParams.set('lang', lang);
+  history.replaceState(null, '', url);
+  render();
+});
+ok.onchange = update;
+render();
+if (location.protocol === 'file:' || !isSecureContext || !navigator.serial) {
+  state = 'unsupported';
+} else {
+  try {
+    await import('https://unpkg.com/esp-web-tools@10.4.0/dist/web/install-button.js?module');
+    await customElements.whenDefined('esp-web-install-button');
+    state = 'ready';
+  } catch { state = 'error'; }
+}
+update();
 </script></html>

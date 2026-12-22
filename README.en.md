@@ -8,7 +8,7 @@ SB16 is a standalone stereo audio processor for sources with an I²S output. It 
 
 **I²S source → SB16 → PCM5102A → amplifier line input**
 
-**[Install from your browser](https://witaliy76.github.io/SB16/)** · [REV 7 GPIO connections](https://witaliy76.github.io/SB16/#gpio)
+**[Install from your browser](https://witaliy76.github.io/SB16/?lang=en)** · [REV 7 GPIO connections](https://witaliy76.github.io/SB16/?lang=en#gpio)
 
 For a first installation on an ESP32-S3 N16R8, open the installer in desktop Chrome or Edge. **A full installation erases settings and presets.**
 
