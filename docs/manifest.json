@@ -1,0 +1,15 @@
+{
+  "name": "SB16 N16R8",
+  "version": "2238bb77",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "full.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
