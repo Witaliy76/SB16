@@ -12,9 +12,9 @@ SB16 — автономный звуковой процессор для уст�
 
 Для первой установки на ESP32-S3 N16R8 открой страницу в Chrome или Edge на компьютере. **Полная запись стирает настройки и пресеты.**
 
-[Скачать для первой установки](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-First-install.zip) · [Скачать раздельные BIN](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-Separate.zip) · [Только пульт для Windows](https://github.com/Witaliy76/SB16remote/releases/download/studio-2026.12.21/SB16remote-Windows-x64.zip)
+[Скачать для первой установки](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-First-install.zip) · [Скачать раздельные BIN](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-Separate.zip) · [Только пульт для Windows](https://github.com/Witaliy76/SB16remote/releases/latest/download/SB16remote-Windows-x64.zip)
 
-В обоих архивах есть пульт SB16remote и инструкция на русском языке.
+Оба архива прошивки содержат предыдущую версию пульта и инструкцию на русском языке. Для выбора языка скачай пульт отдельно.
 
 > **Первая установка стирает настройки DSP.** Если модуль уже работает, сначала прочитай [как обновить только приложение](docs/FLASHING.md).
 

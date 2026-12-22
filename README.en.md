@@ -12,9 +12,9 @@ SB16 is a standalone stereo audio processor for sources with an I²S output. It 
 
 For a first installation on an ESP32-S3 N16R8, open the installer in desktop Chrome or Edge. **A full installation erases settings and presets.**
 
-[First installation ZIP](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-First-install.zip) · [Separate BIN files](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-Separate.zip) · [Windows controller only](https://github.com/Witaliy76/SB16remote/releases/download/studio-2026.12.21/SB16remote-Windows-x64.zip)
+[First installation ZIP](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-First-install.zip) · [Separate BIN files](https://github.com/Witaliy76/SB16/releases/download/fw-2238bb77/SB16-N16R8-2238bb77-Separate.zip) · [Windows controller only](https://github.com/Witaliy76/SB16remote/releases/latest/download/SB16remote-Windows-x64.zip)
 
-Both firmware archives include SB16remote and instructions in Russian.
+Both firmware archives include the previous controller and Russian instructions. Download the standalone controller for language selection.
 
 > **First installation erases DSP settings.** If your SB16 is already running, read the [application-only update instructions](docs/FLASHING.md) first. Use this method only with a compatible partition layout.
 

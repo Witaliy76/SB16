@@ -4,7 +4,7 @@
 
 ## Запуск в Windows 10 или 11
 
-[Скачать пульт для Windows x64](https://github.com/Witaliy76/SB16remote/releases/download/studio-2026.12.21/SB16remote-Windows-x64.zip). Распакуй ZIP. Если ты скачал прошивку, пульт уже есть в её архиве.
+[Скачать пульт для Windows x64](https://github.com/Witaliy76/SB16remote/releases/latest/download/SB16remote-Windows-x64.zip). Распакуй ZIP. В архиве прошивки 2238bb77 осталась предыдущая версия. В новом пульте язык выбирается рядом с About.
 
 Пульт распространяется одним файлом `SB16remote.exe`. Python устанавливать не нужно. Если Windows не обнаружит WebView2 Runtime, пульт предложит открыть [страницу Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/). Установи Evergreen Runtime и запусти пульт снова.
 
