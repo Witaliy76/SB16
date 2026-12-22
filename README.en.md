@@ -18,7 +18,7 @@ Both firmware archives include SB16remote and instructions in Russian.
 
 > **First installation erases DSP settings.** If your SB16 is already running, read the [application-only update instructions](docs/FLASHING.md) first. Use this method only with a compatible partition layout.
 
-[Flashing guide](docs/FLASHING.md) · [Sound setup](docs/REMOTE.md) · [Full wiring diagram](docs/SB16-I2S-Source-REV7.png) (Russian)
+[Flashing guide](docs/FLASHING.md) · [Sound setup](docs/REMOTE.md) · [Full wiring diagram](docs/SB16-I2S-Source-REV7-en.png)
 
 ## What the controls do
 
@@ -41,7 +41,7 @@ Both firmware archives include SB16remote and instructions in Russian.
 
 ## Wiring
 
-![REV 7. The source supplies BCK and LRCK. Audio enters GPIO6 and leaves GPIO7 for the DAC DIN pin.](docs/SB16-I2S-Source-REV7.png)
+![REV 7. The source supplies BCK and LRCK. Audio enters GPIO6 and leaves GPIO7 for the DAC DIN pin.](docs/SB16-I2S-Source-REV7-en.png)
 
 **Use 3.3 V I²S logic.** Connect all three grounds. When powering SB16 over USB, leave its 5V pin unpowered. Follow the source and DAC manufacturers’ power instructions.
 

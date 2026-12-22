@@ -19,7 +19,7 @@
 <tr><th>GPIO15</th><td><span data-en="MUTE → 680 Ω–1 kΩ → XSMT. Add a 10 kΩ pull-down from XSMT to GND. Disconnect any direct link from XSMT to 3.3 V first.">MUTE → 680 Ом–1 кОм → XSMT. От XSMT поставь 10 кОм на GND. Сначала разомкни прямую связь XSMT с 3,3 В, если она есть.</span></td></tr></table>
 <p><span data-en="Connect source BCK and LRCK directly to DAC BCK and LCK. Fit 33–100 Ω resistors on the branches to GPIO4 and GPIO5 and on each data line (GPIO6 and GPIO7). Tie DAC SCK to GND and set FMT to LOW. Never connect source DOUT directly to DAC DIN.">BCK и LRCK идут с источника прямо на BCK и LCK ЦАП. На ответвлениях к GPIO4 и GPIO5 и в линиях данных GPIO6 и GPIO7 поставь по 33–100 Ом. На ЦАП SCK соединяется с GND, FMT — LOW. Не соединяй DOUT источника с DIN ЦАП.</span></p>
 <a href="SB16-I2S-Source-REV7.png"><img loading="lazy" src="SB16-I2S-Source-REV7.png" alt="Открыть полную схему подключения REV 7"></a></section>
-<p><span data-en="Personal, non-commercial use only. Resale prohibited. ">Только для личного некоммерческого использования. Перепродажа запрещена. </span><a href="https://github.com/Witaliy76/SB16/blob/main/LICENSE"><span data-en="Firmware license">Лицензия прошивки</span></a></p><footer><a href="SB16-I2S-Source-REV7.png"><span data-en="Wiring diagram (Russian)">Схема подключения</span></a><a href="https://github.com/Witaliy76/SB16/releases/latest"><span data-en="Firmware ZIP">Прошивка ZIP</span></a><a href="https://github.com/Witaliy76/SB16remote/releases/latest"><span data-en="Download controller ↗">Скачать пульт ↗</span></a></footer></main>
+<p><span data-en="Personal, non-commercial use only. Resale prohibited. ">Только для личного некоммерческого использования. Перепродажа запрещена. </span><a href="https://github.com/Witaliy76/SB16/blob/main/LICENSE"><span data-en="Firmware license">Лицензия прошивки</span></a></p><footer><a href="SB16-I2S-Source-REV7.png"><span data-en="Wiring diagram">Схема подключения</span></a><a href="https://github.com/Witaliy76/SB16/releases/latest"><span data-en="Firmware ZIP">Прошивка ZIP</span></a><a href="https://github.com/Witaliy76/SB16remote/releases/latest"><span data-en="Download controller ↗">Скачать пульт ↗</span></a></footer></main>
 <script type="module">
 const $ = selector => document.querySelector(selector);
 const ok = $('#ok'), go = $('#go'), installer = $('esp-web-install-button');
@@ -53,7 +53,11 @@ function render() {
   labels.forEach(el => el.textContent = el.dataset[lang]);
   buttons.forEach(el => el.setAttribute('aria-pressed', String(el.lang === lang)));
   $('table').setAttribute('aria-label', en ? 'ESP32-S3 pins' : 'Выводы ESP32-S3');
-  $('img').alt = en ? 'Open REV 7 wiring diagram (Russian)' : 'Открыть полную схему подключения REV 7';
+  const diagram = en ? 'SB16-I2S-Source-REV7-en.png' : 'SB16-I2S-Source-REV7.png';
+  $('img').src = diagram;
+  $('img').closest('a').href = diagram;
+  $('footer a').href = diagram;
+  $('img').alt = en ? 'Open REV 7 wiring diagram' : 'Открыть полную схему подключения REV 7';
   update();
 }
 buttons.forEach(el => el.onclick = () => {
