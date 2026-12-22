@@ -1,3 +1,5 @@
+**Русский** · [English](README.en.md)
+
 # SB16
 
 **ESP32-S3 N16R8 · сборка 2238bb77 · 16 декабря 2026 · Witaliy76**
@@ -66,3 +68,7 @@ R1–R4 — по 33–100 Ом. R1 и R2 ставь только на отвод
 [Протокол DFE v1.0](https://github.com/Witaliy76/DFE_proto/blob/main/docs/PROTOCOL.md) · [SB16remote](https://github.com/Witaliy76/SB16remote)
 
 Автор проекта — [Witaliy76](https://github.com/Witaliy76).
+
+## Лицензия
+
+[Прошивка SB16](LICENSE) предназначена только для личного некоммерческого использования. Перепродажа запрещена. На входящий в архивы [пульт SB16remote](https://github.com/Witaliy76/SB16remote/blob/main/LICENSE) действует отдельная лицензия MIT.
